@@ -1,0 +1,3 @@
+C:/Users/Dell/OneDrive/Desktop/Proiecte/C/Calculator 2.0/cmake-build-debug/CMakeFiles/Calculator_2_0.dir
+C:/Users/Dell/OneDrive/Desktop/Proiecte/C/Calculator 2.0/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Dell/OneDrive/Desktop/Proiecte/C/Calculator 2.0/cmake-build-debug/CMakeFiles/rebuild_cache.dir
